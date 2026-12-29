@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="1200" viewBox="-22 -33 264 320">
+  <title>Competition chassis flat pattern</title>
+  <desc>The plate spans 198 by 250 millimeters before bending. Blue dashed lines mark the five bends.</desc>
+  <rect x="-22" y="-33" width="264" height="320" fill="#f5f8fc"/>
+  <g stroke="#203854" stroke-width=".9">
+    <polygon fill="#e1ebf8" points="13,0 185,0 185,37 165,37 165,74.2 164.6,74.2 164.6,75 198,75 198,145 180,197 164.6,197 164.6,197.8 165,197.8 165,250 33,250 33,197.8 33.4,197.8 33.4,197 18,197 0,145 0,75 33.4,75 33.4,74.2 33,74.2 33,37 13,37"/>
+    <path d="M32.4 37L32.4 0 M165.6 0L165.6 37 M32.1 75L32.1 197 M165.9 197L165.9 75 M165 39.1L33 39.1" fill="none" stroke="#1957c9" stroke-dasharray="4 2"/>
+  </g>
+  <g fill="white" stroke="#203854" stroke-width=".7">
+    <circle cx="111.5" cy="225" r="1.65"/>
+    <circle cx="86.7" cy="225" r="1.65"/>
+    <circle cx="99.1" cy="246.5" r="1.65"/>
+    <circle cx="6.25" cy="121.6" r="1.35"/>
+    <circle cx="15" cy="101" r="4"/>
+    <circle cx="15" cy="112.3" r="4"/>
+    <circle cx="15" cy="132" r="4"/>
+    <circle cx="23.75" cy="121.6" r="1.35"/>
+    <circle cx="99.1" cy="246.5" r="2.35"/>
+    <circle cx="86.7" cy="225" r="2.35"/>
+    <circle cx="111.5" cy="225" r="2.35"/>
+    <circle cx="106.9" cy="65" r="2"/>
+    <circle cx="155.1" cy="141" r="1.5"/>
+    <circle cx="64.1" cy="125" r="11"/>
+    <circle cx="132.4" cy="81.4" r="2.6"/>
+    <circle cx="91.1" cy="65" r="2"/>
+    <circle cx="105.22" cy="99" r="2"/>
+    <circle cx="65.7" cy="81.4" r="2.6"/>
+    <circle cx="134.1" cy="125" r="11"/>
+    <circle cx="111.1" cy="141" r="1.5"/>
+    <circle cx="89.75" cy="99" r="2"/>
+    <circle cx="183" cy="112.3" r="4"/>
+    <circle cx="174.25" cy="121.6" r="1.35"/>
+    <circle cx="191.75" cy="121.6" r="1.35"/>
+    <circle cx="183" cy="101" r="4"/>
+    <circle cx="183" cy="132" r="4"/>
+  </g>
+  <g fill="none" stroke="#526981" stroke-width=".55">
+    <path d="M0 70V-17 M198 70V-17 M0 -13H72 M126 -13H198 M-2 -11l4 -4 M196 -11l4 -4"/>
+    <path d="M191 0H222 M171 250H222 M218 0V98 M218 152V250 M216 2l4 -4 M216 252l4 -4"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="10" fill="#203854" text-anchor="middle">
+    <text x="99" y="-10">198 mm</text>
+    <text transform="translate(221 125) rotate(-90)">250 mm</text>
+    <path stroke="#1957c9" stroke-dasharray="4 2" d="M59 269h22"/>
+    <text x="116" y="272">Bend lines</text>
+  </g>
+</svg>
