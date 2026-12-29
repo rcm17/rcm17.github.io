@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>RM</title>
+  <rect width="32" height="32" rx="6" fill="#1957c9"/>
+  <g fill="#fff">
+    <path fill-rule="evenodd" d="M2 7h6.3c4 0 6.1 2.2 6.1 5.7 0 2.5-1.1 4.3-3.3 5.2l4.2 7.1h-4.2l-3.7-6.5H5.6V25H2ZM5.6 10.2v5.2h2.5c1.8 0 2.7-.9 2.7-2.6s-.9-2.6-2.7-2.6Z"/>
+    <path d="M16 25V7h3.7L23 15.5 26.3 7H30v18h-3.4V14.8L24 21h-2l-2.6-6.2V25Z"/>
+  </g>
+</svg>
